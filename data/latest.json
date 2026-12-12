@@ -1,113 +1,27 @@
 {
   "sport": "football",
   "league": "college-football",
-  "date": "20261205",
-  "count": 5,
+  "date": "20261212",
+  "count": 1,
   "games": [
     {
-      "id": "401869536",
-      "name": "Toledo Rockets at Buffalo Bulls",
-      "shortName": "TOL VS BUFF",
-      "date": "2026-12-05T17:00Z",
-      "state": "in",
-      "status": "1:56 - 4th",
-      "completed": false,
-      "home": {
-        "id": "2084",
-        "abbr": "BUFF",
-        "name": "Buffalo Bulls",
-        "score": "16"
-      },
-      "away": {
-        "id": "2649",
-        "abbr": "TOL",
-        "name": "Toledo Rockets",
-        "score": "17"
-      }
-    },
-    {
-      "id": "401858318",
-      "name": "Wake Forest Demon Deacons at Miami Hurricanes",
-      "shortName": "WAKE VS MIA",
-      "date": "2026-12-05T17:00Z",
-      "state": "post",
-      "status": "Final",
-      "completed": true,
-      "home": {
-        "id": "2390",
-        "abbr": "MIA",
-        "name": "Miami Hurricanes",
-        "score": "31",
-        "winner": false
-      },
-      "away": {
-        "id": "154",
-        "abbr": "WAKE",
-        "name": "Wake Forest Demon Deacons",
-        "score": "34",
-        "winner": true
-      }
-    },
-    {
-      "id": "401869545",
-      "name": "Texas Longhorns at Georgia Bulldogs",
-      "shortName": "TEX VS UGA",
-      "date": "2026-12-05T21:00Z",
+      "id": "401862844",
+      "name": "Navy Midshipmen at Army Black Knights",
+      "shortName": "NAVY VS ARMY",
+      "date": "2026-12-12T20:00Z",
       "state": "pre",
-      "status": "12/5 - 4:00 PM EST",
+      "status": "12/12 - 3:00 PM EST",
       "completed": false,
       "home": {
-        "id": "61",
-        "abbr": "UGA",
-        "name": "Georgia Bulldogs",
+        "id": "349",
+        "abbr": "ARMY",
+        "name": "Army Black Knights",
         "score": "0"
       },
       "away": {
-        "id": "251",
-        "abbr": "TEX",
-        "name": "Texas Longhorns",
-        "score": "0"
-      }
-    },
-    {
-      "id": "401869534",
-      "name": "UCLA Bruins at Indiana Hoosiers",
-      "shortName": "UCLA VS IU",
-      "date": "2026-12-06T01:00Z",
-      "state": "pre",
-      "status": "12/5 - 8:00 PM EST",
-      "completed": false,
-      "home": {
-        "id": "84",
-        "abbr": "IU",
-        "name": "Indiana Hoosiers",
-        "score": "0"
-      },
-      "away": {
-        "id": "26",
-        "abbr": "UCLA",
-        "name": "UCLA Bruins",
-        "score": "0"
-      }
-    },
-    {
-      "id": "401869532",
-      "name": "North Texas Mean Green at UTSA Roadrunners",
-      "shortName": "UNT @ UTSA",
-      "date": "2026-12-06T01:00Z",
-      "state": "pre",
-      "status": "12/5 - 8:00 PM EST",
-      "completed": false,
-      "home": {
-        "id": "2636",
-        "abbr": "UTSA",
-        "name": "UTSA Roadrunners",
-        "score": "0"
-      },
-      "away": {
-        "id": "249",
-        "abbr": "UNT",
-        "name": "North Texas Mean Green",
+        "id": "2426",
+        "abbr": "NAVY",
+        "name": "Navy Midshipmen",
         "score": "0"
       }
     }
