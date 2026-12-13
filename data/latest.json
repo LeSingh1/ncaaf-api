@@ -9,20 +9,22 @@
       "name": "Navy Midshipmen at Army Black Knights",
       "shortName": "NAVY VS ARMY",
       "date": "2026-12-12T20:00Z",
-      "state": "pre",
-      "status": "12/12 - 3:00 PM EST",
-      "completed": false,
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "home": {
         "id": "349",
         "abbr": "ARMY",
         "name": "Army Black Knights",
-        "score": "0"
+        "score": "27",
+        "winner": true
       },
       "away": {
         "id": "2426",
         "abbr": "NAVY",
         "name": "Navy Midshipmen",
-        "score": "0"
+        "score": "24",
+        "winner": false
       }
     }
   ]
