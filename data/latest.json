@@ -1,48 +1,27 @@
 {
   "sport": "football",
   "league": "college-football",
-  "date": "20261215",
-  "count": 2,
+  "date": "20261216",
+  "count": 1,
   "games": [
     {
-      "id": "401874403",
-      "name": "Kennesaw State Owls at Tulsa Golden Hurricane",
-      "shortName": "KENN VS TLSA",
-      "date": "2026-12-15T22:30Z",
+      "id": "401932016",
+      "name": "South Alabama Jaguars at Fresno State Bulldogs",
+      "shortName": "USA VS FRES",
+      "date": "2026-12-17T00:30Z",
       "state": "pre",
-      "status": "12/15 - 5:30 PM EST",
+      "status": "12/16 - 7:30 PM EST",
       "completed": false,
       "home": {
-        "id": "202",
-        "abbr": "TLSA",
-        "name": "Tulsa Golden Hurricane",
+        "id": "278",
+        "abbr": "FRES",
+        "name": "Fresno State Bulldogs",
         "score": "0"
       },
       "away": {
-        "id": "338",
-        "abbr": "KENN",
-        "name": "Kennesaw State Owls",
-        "score": "0"
-      }
-    },
-    {
-      "id": "401874404",
-      "name": "Buffalo Bulls at North Texas Mean Green",
-      "shortName": "BUFF VS UNT",
-      "date": "2026-12-16T02:00Z",
-      "state": "pre",
-      "status": "12/15 - 9:00 PM EST",
-      "completed": false,
-      "home": {
-        "id": "249",
-        "abbr": "UNT",
-        "name": "North Texas Mean Green",
-        "score": "0"
-      },
-      "away": {
-        "id": "2084",
-        "abbr": "BUFF",
-        "name": "Buffalo Bulls",
+        "id": "6",
+        "abbr": "USA",
+        "name": "South Alabama Jaguars",
         "score": "0"
       }
     }
