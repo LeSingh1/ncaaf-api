@@ -1,27 +1,69 @@
 {
   "sport": "football",
   "league": "college-football",
-  "date": "20261216",
-  "count": 1,
+  "date": "20261218",
+  "count": 3,
   "games": [
     {
-      "id": "401932016",
-      "name": "South Alabama Jaguars at Fresno State Bulldogs",
-      "shortName": "USA VS FRES",
-      "date": "2026-12-17T00:30Z",
-      "state": "pre",
-      "status": "12/16 - 7:30 PM EST",
+      "id": "401874405",
+      "name": "UConn Huskies at Florida Atlantic Owls",
+      "shortName": "CONN @ FAU",
+      "date": "2026-12-18T16:00Z",
+      "state": "in",
+      "status": "0:23 - 2nd",
       "completed": false,
       "home": {
-        "id": "278",
-        "abbr": "FRES",
-        "name": "Fresno State Bulldogs",
+        "id": "2226",
+        "abbr": "FAU",
+        "name": "Florida Atlantic Owls",
         "score": "0"
       },
       "away": {
-        "id": "6",
-        "abbr": "USA",
-        "name": "South Alabama Jaguars",
+        "id": "41",
+        "abbr": "CONN",
+        "name": "UConn Huskies",
+        "score": "28"
+      }
+    },
+    {
+      "id": "401874406",
+      "name": "Cincinnati Bearcats at Alabama Crimson Tide",
+      "shortName": "CIN VS ALA",
+      "date": "2026-12-18T19:30Z",
+      "state": "pre",
+      "status": "12/18 - 2:30 PM EST",
+      "completed": false,
+      "home": {
+        "id": "333",
+        "abbr": "ALA",
+        "name": "Alabama Crimson Tide",
+        "score": "0"
+      },
+      "away": {
+        "id": "2132",
+        "abbr": "CIN",
+        "name": "Cincinnati Bearcats",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401874295",
+      "name": "Indiana Hoosiers at BYU Cougars",
+      "shortName": "IU @ BYU",
+      "date": "2026-12-19T01:00Z",
+      "state": "pre",
+      "status": "12/18 - 8:00 PM EST",
+      "completed": false,
+      "home": {
+        "id": "252",
+        "abbr": "BYU",
+        "name": "BYU Cougars",
+        "score": "0"
+      },
+      "away": {
+        "id": "84",
+        "abbr": "IU",
+        "name": "Indiana Hoosiers",
         "score": "0"
       }
     }
