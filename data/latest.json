@@ -1,69 +1,111 @@
 {
   "sport": "football",
   "league": "college-football",
-  "date": "20261218",
-  "count": 3,
+  "date": "20261219",
+  "count": 5,
   "games": [
     {
-      "id": "401874405",
-      "name": "UConn Huskies at Florida Atlantic Owls",
-      "shortName": "CONN @ FAU",
-      "date": "2026-12-18T16:00Z",
-      "state": "in",
-      "status": "0:23 - 2nd",
-      "completed": false,
-      "home": {
-        "id": "2226",
-        "abbr": "FAU",
-        "name": "Florida Atlantic Owls",
-        "score": "0"
-      },
-      "away": {
-        "id": "41",
-        "abbr": "CONN",
-        "name": "UConn Huskies",
-        "score": "28"
-      }
-    },
-    {
-      "id": "401874406",
-      "name": "Cincinnati Bearcats at Alabama Crimson Tide",
-      "shortName": "CIN VS ALA",
-      "date": "2026-12-18T19:30Z",
+      "id": "401874296",
+      "name": "Iowa Hawkeyes at Tennessee Volunteers",
+      "shortName": "IOWA @ TENN",
+      "date": "2026-12-19T17:00Z",
       "state": "pre",
-      "status": "12/18 - 2:30 PM EST",
+      "status": "12/19 - 12:00 PM EST",
       "completed": false,
       "home": {
-        "id": "333",
-        "abbr": "ALA",
-        "name": "Alabama Crimson Tide",
+        "id": "2633",
+        "abbr": "TENN",
+        "name": "Tennessee Volunteers",
         "score": "0"
       },
       "away": {
-        "id": "2132",
-        "abbr": "CIN",
-        "name": "Cincinnati Bearcats",
+        "id": "2294",
+        "abbr": "IOWA",
+        "name": "Iowa Hawkeyes",
         "score": "0"
       }
     },
     {
-      "id": "401874295",
-      "name": "Indiana Hoosiers at BYU Cougars",
-      "shortName": "IU @ BYU",
-      "date": "2026-12-19T01:00Z",
+      "id": "401874297",
+      "name": "Boise State Broncos at Texas Longhorns",
+      "shortName": "BOIS @ TEX",
+      "date": "2026-12-19T20:30Z",
       "state": "pre",
-      "status": "12/18 - 8:00 PM EST",
+      "status": "12/19 - 3:30 PM EST",
       "completed": false,
       "home": {
-        "id": "252",
-        "abbr": "BYU",
-        "name": "BYU Cougars",
+        "id": "251",
+        "abbr": "TEX",
+        "name": "Texas Longhorns",
         "score": "0"
       },
       "away": {
-        "id": "84",
-        "abbr": "IU",
-        "name": "Indiana Hoosiers",
+        "id": "68",
+        "abbr": "BOIS",
+        "name": "Boise State Broncos",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401935634",
+      "name": "South Dakota Coyotes at South Dakota State Jackrabbits",
+      "shortName": "SDAK @ SDST",
+      "date": "2026-12-19T21:00Z",
+      "state": "pre",
+      "status": "12/19 - 4:00 PM EST",
+      "completed": false,
+      "home": {
+        "id": "2571",
+        "abbr": "SDST",
+        "name": "South Dakota State Jackrabbits",
+        "score": "0"
+      },
+      "away": {
+        "id": "233",
+        "abbr": "SDAK",
+        "name": "South Dakota Coyotes",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401874298",
+      "name": "Texas Tech Red Raiders at Miami Hurricanes",
+      "shortName": "TTU @ MIA",
+      "date": "2026-12-20T00:30Z",
+      "state": "pre",
+      "status": "12/19 - 7:30 PM EST",
+      "completed": false,
+      "home": {
+        "id": "2390",
+        "abbr": "MIA",
+        "name": "Miami Hurricanes",
+        "score": "0"
+      },
+      "away": {
+        "id": "2641",
+        "abbr": "TTU",
+        "name": "Texas Tech Red Raiders",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401935635",
+      "name": "Stephen F. Austin Lumberjacks at Montana State Bobcats",
+      "shortName": "SFA @ MTST",
+      "date": "2026-12-20T01:00Z",
+      "state": "pre",
+      "status": "12/19 - 8:00 PM EST",
+      "completed": false,
+      "home": {
+        "id": "147",
+        "abbr": "MTST",
+        "name": "Montana State Bobcats",
+        "score": "0"
+      },
+      "away": {
+        "id": "2617",
+        "abbr": "SFA",
+        "name": "Stephen F. Austin Lumberjacks",
         "score": "0"
       }
     }
