@@ -1,112 +1,51 @@
 {
   "sport": "football",
   "league": "college-football",
-  "date": "20261219",
-  "count": 5,
+  "date": "20261221",
+  "count": 2,
   "games": [
     {
-      "id": "401874296",
-      "name": "Iowa Hawkeyes at Tennessee Volunteers",
-      "shortName": "IOWA @ TENN",
-      "date": "2026-12-19T17:00Z",
-      "state": "pre",
-      "status": "12/19 - 12:00 PM EST",
+      "id": "401874408",
+      "name": "Western Michigan Broncos at Texas State Bobcats",
+      "shortName": "WMU VS TXST",
+      "date": "2026-12-21T19:30Z",
+      "state": "in",
+      "status": "0:29 - 2nd",
       "completed": false,
       "home": {
-        "id": "2633",
-        "abbr": "TENN",
-        "name": "Tennessee Volunteers",
-        "score": "0"
+        "id": "326",
+        "abbr": "TXST",
+        "name": "Texas State Bobcats",
+        "score": "30"
       },
       "away": {
-        "id": "2294",
-        "abbr": "IOWA",
-        "name": "Iowa Hawkeyes",
-        "score": "0"
+        "id": "2711",
+        "abbr": "WMU",
+        "name": "Western Michigan Broncos",
+        "score": "7"
       }
     },
     {
-      "id": "401874297",
-      "name": "Boise State Broncos at Texas Longhorns",
-      "shortName": "BOIS @ TEX",
-      "date": "2026-12-19T20:30Z",
-      "state": "pre",
-      "status": "12/19 - 3:30 PM EST",
-      "completed": false,
+      "id": "401874407",
+      "name": "App State Mountaineers at Middle Tennessee Blue Raiders",
+      "shortName": "APP VS MTSU",
+      "date": "2026-12-21T16:00Z",
+      "state": "post",
+      "status": "Final",
+      "completed": true,
       "home": {
-        "id": "251",
-        "abbr": "TEX",
-        "name": "Texas Longhorns",
-        "score": "0"
+        "id": "2393",
+        "abbr": "MTSU",
+        "name": "Middle Tennessee Blue Raiders",
+        "score": "10",
+        "winner": false
       },
       "away": {
-        "id": "68",
-        "abbr": "BOIS",
-        "name": "Boise State Broncos",
-        "score": "0"
-      }
-    },
-    {
-      "id": "401935634",
-      "name": "South Dakota Coyotes at South Dakota State Jackrabbits",
-      "shortName": "SDAK @ SDST",
-      "date": "2026-12-19T21:00Z",
-      "state": "pre",
-      "status": "12/19 - 4:00 PM EST",
-      "completed": false,
-      "home": {
-        "id": "2571",
-        "abbr": "SDST",
-        "name": "South Dakota State Jackrabbits",
-        "score": "0"
-      },
-      "away": {
-        "id": "233",
-        "abbr": "SDAK",
-        "name": "South Dakota Coyotes",
-        "score": "0"
-      }
-    },
-    {
-      "id": "401874298",
-      "name": "Texas Tech Red Raiders at Miami Hurricanes",
-      "shortName": "TTU @ MIA",
-      "date": "2026-12-20T00:30Z",
-      "state": "pre",
-      "status": "12/19 - 7:30 PM EST",
-      "completed": false,
-      "home": {
-        "id": "2390",
-        "abbr": "MIA",
-        "name": "Miami Hurricanes",
-        "score": "0"
-      },
-      "away": {
-        "id": "2641",
-        "abbr": "TTU",
-        "name": "Texas Tech Red Raiders",
-        "score": "0"
-      }
-    },
-    {
-      "id": "401935635",
-      "name": "Stephen F. Austin Lumberjacks at Montana State Bobcats",
-      "shortName": "SFA @ MTST",
-      "date": "2026-12-20T01:00Z",
-      "state": "pre",
-      "status": "12/19 - 8:00 PM EST",
-      "completed": false,
-      "home": {
-        "id": "147",
-        "abbr": "MTST",
-        "name": "Montana State Bobcats",
-        "score": "0"
-      },
-      "away": {
-        "id": "2617",
-        "abbr": "SFA",
-        "name": "Stephen F. Austin Lumberjacks",
-        "score": "0"
+        "id": "2026",
+        "abbr": "APP",
+        "name": "App State Mountaineers",
+        "score": "45",
+        "winner": true
       }
     }
   ]
