@@ -1,51 +1,70 @@
 {
   "sport": "football",
   "league": "college-football",
-  "date": "20261221",
-  "count": 2,
+  "date": "20261222",
+  "count": 3,
   "games": [
     {
-      "id": "401874408",
-      "name": "Western Michigan Broncos at Texas State Bobcats",
-      "shortName": "WMU VS TXST",
-      "date": "2026-12-21T19:30Z",
+      "id": "401874409",
+      "name": "Delaware Blue Hens at Miami (OH) RedHawks",
+      "shortName": "DEL VS M-OH",
+      "date": "2026-12-22T18:30Z",
       "state": "in",
-      "status": "0:29 - 2nd",
+      "status": "9:37 - 2nd",
       "completed": false,
       "home": {
-        "id": "326",
-        "abbr": "TXST",
-        "name": "Texas State Bobcats",
-        "score": "30"
+        "id": "193",
+        "abbr": "M-OH",
+        "name": "Miami (OH) RedHawks",
+        "score": "0"
       },
       "away": {
-        "id": "2711",
-        "abbr": "WMU",
-        "name": "Western Michigan Broncos",
-        "score": "7"
+        "id": "48",
+        "abbr": "DEL",
+        "name": "Delaware Blue Hens",
+        "score": "0"
       }
     },
     {
-      "id": "401874407",
-      "name": "App State Mountaineers at Middle Tennessee Blue Raiders",
-      "shortName": "APP VS MTSU",
-      "date": "2026-12-21T16:00Z",
-      "state": "post",
-      "status": "Final",
-      "completed": true,
+      "id": "401874410",
+      "name": "Toledo Rockets at Georgia Southern Eagles",
+      "shortName": "TOL VS GASO",
+      "date": "2026-12-22T22:00Z",
+      "state": "pre",
+      "status": "12/22 - 5:00 PM EST",
+      "completed": false,
       "home": {
-        "id": "2393",
-        "abbr": "MTSU",
-        "name": "Middle Tennessee Blue Raiders",
-        "score": "10",
-        "winner": false
+        "id": "290",
+        "abbr": "GASO",
+        "name": "Georgia Southern Eagles",
+        "score": "0"
       },
       "away": {
-        "id": "2026",
-        "abbr": "APP",
-        "name": "App State Mountaineers",
-        "score": "45",
-        "winner": true
+        "id": "2649",
+        "abbr": "TOL",
+        "name": "Toledo Rockets",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401874411",
+      "name": "Arizona State Sun Devils at Washington Huskies",
+      "shortName": "ASU VS WASH",
+      "date": "2026-12-23T01:30Z",
+      "state": "pre",
+      "status": "12/22 - 8:30 PM EST",
+      "completed": false,
+      "home": {
+        "id": "264",
+        "abbr": "WASH",
+        "name": "Washington Huskies",
+        "score": "0"
+      },
+      "away": {
+        "id": "9",
+        "abbr": "ASU",
+        "name": "Arizona State Sun Devils",
+        "score": "0"
       }
     }
   ]
