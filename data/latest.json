@@ -1,69 +1,90 @@
 {
   "sport": "football",
   "league": "college-football",
-  "date": "20261222",
-  "count": 3,
+  "date": "20261223",
+  "count": 4,
   "games": [
     {
-      "id": "401874409",
-      "name": "Delaware Blue Hens at Miami (OH) RedHawks",
-      "shortName": "DEL VS M-OH",
-      "date": "2026-12-22T18:30Z",
+      "id": "401874412",
+      "name": "Louisiana Ragin' Cajuns at Jacksonville State Gamecocks",
+      "shortName": "UL VS JXST",
+      "date": "2026-12-23T19:00Z",
       "state": "in",
-      "status": "9:37 - 2nd",
+      "status": "15:00 - 1st",
       "completed": false,
       "home": {
-        "id": "193",
-        "abbr": "M-OH",
-        "name": "Miami (OH) RedHawks",
+        "id": "55",
+        "abbr": "JXST",
+        "name": "Jacksonville State Gamecocks",
         "score": "0"
       },
       "away": {
-        "id": "48",
-        "abbr": "DEL",
-        "name": "Delaware Blue Hens",
+        "id": "309",
+        "abbr": "UL",
+        "name": "Louisiana Ragin' Cajuns",
         "score": "0"
       }
     },
     {
-      "id": "401874410",
-      "name": "Toledo Rockets at Georgia Southern Eagles",
-      "shortName": "TOL VS GASO",
-      "date": "2026-12-22T22:00Z",
+      "id": "401874413",
+      "name": "UTSA Roadrunners at Air Force Falcons",
+      "shortName": "UTSA VS AFA",
+      "date": "2026-12-23T22:30Z",
       "state": "pre",
-      "status": "12/22 - 5:00 PM EST",
+      "status": "12/23 - 5:30 PM EST",
       "completed": false,
       "home": {
-        "id": "290",
-        "abbr": "GASO",
-        "name": "Georgia Southern Eagles",
+        "id": "2005",
+        "abbr": "AFA",
+        "name": "Air Force Falcons",
         "score": "0"
       },
       "away": {
-        "id": "2649",
-        "abbr": "TOL",
-        "name": "Toledo Rockets",
+        "id": "2636",
+        "abbr": "UTSA",
+        "name": "UTSA Roadrunners",
         "score": "0"
       }
     },
     {
-      "id": "401874411",
-      "name": "Arizona State Sun Devils at Washington Huskies",
-      "shortName": "ASU VS WASH",
-      "date": "2026-12-23T01:30Z",
+      "id": "401915245",
+      "name": "Stanford Cardinal at Oregon State Beavers",
+      "shortName": "STAN VS ORST",
+      "date": "2026-12-24T00:30Z",
       "state": "pre",
-      "status": "12/22 - 8:30 PM EST",
+      "status": "12/23 - 7:30 PM EST",
       "completed": false,
       "home": {
-        "id": "264",
-        "abbr": "WASH",
-        "name": "Washington Huskies",
+        "id": "204",
+        "abbr": "ORST",
+        "name": "Oregon State Beavers",
         "score": "0"
       },
       "away": {
-        "id": "9",
-        "abbr": "ASU",
-        "name": "Arizona State Sun Devils",
+        "id": "24",
+        "abbr": "STAN",
+        "name": "Stanford Cardinal",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401874414",
+      "name": "Liberty Flames at New Mexico Lobos",
+      "shortName": "LIB VS UNM",
+      "date": "2026-12-24T02:00Z",
+      "state": "pre",
+      "status": "12/23 - 9:00 PM EST",
+      "completed": false,
+      "home": {
+        "id": "167",
+        "abbr": "UNM",
+        "name": "New Mexico Lobos",
+        "score": "0"
+      },
+      "away": {
+        "id": "2335",
+        "abbr": "LIB",
+        "name": "Liberty Flames",
         "score": "0"
       }
     }
