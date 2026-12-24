@@ -1,90 +1,48 @@
 {
   "sport": "football",
   "league": "college-football",
-  "date": "20261223",
-  "count": 4,
+  "date": "20261224",
+  "count": 2,
   "games": [
     {
-      "id": "401874412",
-      "name": "Louisiana Ragin' Cajuns at Jacksonville State Gamecocks",
-      "shortName": "UL VS JXST",
-      "date": "2026-12-23T19:00Z",
-      "state": "in",
-      "status": "15:00 - 1st",
+      "id": "401874415",
+      "name": "Wyoming Cowboys at Tulane Green Wave",
+      "shortName": "WYO VS TULN",
+      "date": "2026-12-24T19:30Z",
+      "state": "pre",
+      "status": "12/24 - 2:30 PM EST",
       "completed": false,
       "home": {
-        "id": "55",
-        "abbr": "JXST",
-        "name": "Jacksonville State Gamecocks",
+        "id": "2655",
+        "abbr": "TULN",
+        "name": "Tulane Green Wave",
         "score": "0"
       },
       "away": {
-        "id": "309",
-        "abbr": "UL",
-        "name": "Louisiana Ragin' Cajuns",
+        "id": "2751",
+        "abbr": "WYO",
+        "name": "Wyoming Cowboys",
         "score": "0"
       }
     },
     {
-      "id": "401874413",
-      "name": "UTSA Roadrunners at Air Force Falcons",
-      "shortName": "UTSA VS AFA",
-      "date": "2026-12-23T22:30Z",
+      "id": "401874416",
+      "name": "San Diego State Aztecs at UNLV Rebels",
+      "shortName": "SDSU VS UNLV",
+      "date": "2026-12-25T00:00Z",
       "state": "pre",
-      "status": "12/23 - 5:30 PM EST",
+      "status": "12/24 - 7:00 PM EST",
       "completed": false,
       "home": {
-        "id": "2005",
-        "abbr": "AFA",
-        "name": "Air Force Falcons",
+        "id": "2439",
+        "abbr": "UNLV",
+        "name": "UNLV Rebels",
         "score": "0"
       },
       "away": {
-        "id": "2636",
-        "abbr": "UTSA",
-        "name": "UTSA Roadrunners",
-        "score": "0"
-      }
-    },
-    {
-      "id": "401915245",
-      "name": "Stanford Cardinal at Oregon State Beavers",
-      "shortName": "STAN VS ORST",
-      "date": "2026-12-24T00:30Z",
-      "state": "pre",
-      "status": "12/23 - 7:30 PM EST",
-      "completed": false,
-      "home": {
-        "id": "204",
-        "abbr": "ORST",
-        "name": "Oregon State Beavers",
-        "score": "0"
-      },
-      "away": {
-        "id": "24",
-        "abbr": "STAN",
-        "name": "Stanford Cardinal",
-        "score": "0"
-      }
-    },
-    {
-      "id": "401874414",
-      "name": "Liberty Flames at New Mexico Lobos",
-      "shortName": "LIB VS UNM",
-      "date": "2026-12-24T02:00Z",
-      "state": "pre",
-      "status": "12/23 - 9:00 PM EST",
-      "completed": false,
-      "home": {
-        "id": "167",
-        "abbr": "UNM",
-        "name": "New Mexico Lobos",
-        "score": "0"
-      },
-      "away": {
-        "id": "2335",
-        "abbr": "LIB",
-        "name": "Liberty Flames",
+        "id": "21",
+        "abbr": "SDSU",
+        "name": "San Diego State Aztecs",
         "score": "0"
       }
     }
