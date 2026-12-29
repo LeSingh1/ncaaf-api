@@ -1,51 +1,70 @@
 {
   "sport": "football",
   "league": "college-football",
-  "date": "20261228",
-  "count": 2,
+  "date": "20261229",
+  "count": 3,
   "games": [
     {
-      "id": "401915453",
-      "name": "Duke Blue Devils at Arizona Wildcats",
-      "shortName": "DUKE VS ARIZ",
-      "date": "2026-12-28T22:00Z",
+      "id": "401874424",
+      "name": "East Carolina Pirates at South Carolina Gamecocks",
+      "shortName": "ECU VS SC",
+      "date": "2026-12-29T19:00Z",
       "state": "in",
-      "status": "3:48 - 1st",
+      "status": "12:06 - 2nd",
       "completed": false,
       "home": {
-        "id": "12",
-        "abbr": "ARIZ",
-        "name": "Arizona Wildcats",
+        "id": "2579",
+        "abbr": "SC",
+        "name": "South Carolina Gamecocks",
+        "score": "14"
+      },
+      "away": {
+        "id": "151",
+        "abbr": "ECU",
+        "name": "East Carolina Pirates",
+        "score": "24"
+      }
+    },
+    {
+      "id": "401874425",
+      "name": "Oklahoma State Cowboys at Clemson Tigers",
+      "shortName": "OKST VS CLEM",
+      "date": "2026-12-29T22:30Z",
+      "state": "pre",
+      "status": "12/29 - 5:30 PM EST",
+      "completed": false,
+      "home": {
+        "id": "228",
+        "abbr": "CLEM",
+        "name": "Clemson Tigers",
         "score": "0"
       },
       "away": {
-        "id": "150",
-        "abbr": "DUKE",
-        "name": "Duke Blue Devils",
+        "id": "197",
+        "abbr": "OKST",
+        "name": "Oklahoma State Cowboys",
         "score": "0"
       }
     },
     {
-      "id": "401874423",
-      "name": "Army Black Knights at Virginia Tech Hokies",
-      "shortName": "ARMY VS VT",
-      "date": "2026-12-28T19:00Z",
-      "state": "post",
-      "status": "Final",
-      "completed": true,
+      "id": "401874426",
+      "name": "Houston Cougars at Oregon Ducks",
+      "shortName": "HOU VS ORE",
+      "date": "2026-12-30T02:00Z",
+      "state": "pre",
+      "status": "12/29 - 9:00 PM EST",
+      "completed": false,
       "home": {
-        "id": "259",
-        "abbr": "VT",
-        "name": "Virginia Tech Hokies",
-        "score": "18",
-        "winner": false
+        "id": "2483",
+        "abbr": "ORE",
+        "name": "Oregon Ducks",
+        "score": "0"
       },
       "away": {
-        "id": "349",
-        "abbr": "ARMY",
-        "name": "Army Black Knights",
-        "score": "34",
-        "winner": true
+        "id": "248",
+        "abbr": "HOU",
+        "name": "Houston Cougars",
+        "score": "0"
       }
     }
   ]
