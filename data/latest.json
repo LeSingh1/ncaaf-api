@@ -1,69 +1,90 @@
 {
   "sport": "football",
   "league": "college-football",
-  "date": "20261230",
-  "count": 3,
+  "date": "20261231",
+  "count": 4,
   "games": [
     {
-      "id": "401874427",
-      "name": "Louisville Cardinals at Auburn Tigers",
-      "shortName": "LOU VS AUB",
-      "date": "2026-12-30T16:30Z",
+      "id": "401874429",
+      "name": "Florida Gators at Nebraska Cornhuskers",
+      "shortName": "FLA VS NEB",
+      "date": "2026-12-31T17:00Z",
       "state": "in",
-      "status": "9:13 - 4th",
+      "status": "6:18 - 4th",
       "completed": false,
       "home": {
-        "id": "2",
-        "abbr": "AUB",
-        "name": "Auburn Tigers",
-        "score": "54"
+        "id": "158",
+        "abbr": "NEB",
+        "name": "Nebraska Cornhuskers",
+        "score": "8"
       },
       "away": {
-        "id": "97",
-        "abbr": "LOU",
-        "name": "Louisville Cardinals",
-        "score": "17"
+        "id": "57",
+        "abbr": "FLA",
+        "name": "Florida Gators",
+        "score": "18"
       }
     },
     {
-      "id": "401874428",
-      "name": "Penn State Nittany Lions at Kentucky Wildcats",
-      "shortName": "PSU VS UK",
-      "date": "2026-12-30T20:00Z",
-      "state": "pre",
-      "status": "12/30 - 3:00 PM EST",
+      "id": "401874396",
+      "name": "SMU Mustangs at UCLA Bruins",
+      "shortName": "SMU VS UCLA",
+      "date": "2026-12-31T19:00Z",
+      "state": "in",
+      "status": "13:17 - 2nd",
       "completed": false,
       "home": {
-        "id": "96",
-        "abbr": "UK",
-        "name": "Kentucky Wildcats",
-        "score": "0"
+        "id": "26",
+        "abbr": "UCLA",
+        "name": "UCLA Bruins",
+        "score": "7"
       },
       "away": {
-        "id": "213",
-        "abbr": "PSU",
-        "name": "Penn State Nittany Lions",
+        "id": "2567",
+        "abbr": "SMU",
+        "name": "SMU Mustangs",
         "score": "0"
       }
     },
     {
-      "id": "401874299",
-      "name": "Miami Hurricanes at Utah Utes",
-      "shortName": "MIA VS UTAH",
-      "date": "2026-12-31T00:30Z",
+      "id": "401874430",
+      "name": "USC Trojans at Ole Miss Rebels",
+      "shortName": "USC VS MISS",
+      "date": "2026-12-31T20:45Z",
       "state": "pre",
-      "status": "12/30 - 7:30 PM EST",
+      "status": "12/31 - 3:45 PM EST",
       "completed": false,
       "home": {
-        "id": "254",
-        "abbr": "UTAH",
-        "name": "Utah Utes",
+        "id": "145",
+        "abbr": "MISS",
+        "name": "Ole Miss Rebels",
         "score": "0"
       },
       "away": {
-        "id": "2390",
-        "abbr": "MIA",
-        "name": "Miami Hurricanes",
+        "id": "30",
+        "abbr": "USC",
+        "name": "USC Trojans",
+        "score": "0"
+      }
+    },
+    {
+      "id": "401874431",
+      "name": "Baylor Bears at Missouri Tigers",
+      "shortName": "BAY VS MIZ",
+      "date": "2027-01-01T00:30Z",
+      "state": "pre",
+      "status": "12/31 - 7:30 PM EST",
+      "completed": false,
+      "home": {
+        "id": "142",
+        "abbr": "MIZ",
+        "name": "Missouri Tigers",
+        "score": "0"
+      },
+      "away": {
+        "id": "239",
+        "abbr": "BAY",
+        "name": "Baylor Bears",
         "score": "0"
       }
     }
